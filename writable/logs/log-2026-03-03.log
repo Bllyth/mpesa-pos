@@ -1,0 +1,81 @@
+DEBUG - 2026-03-03 15:00:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+CRITICAL - 2026-03-03 18:00:20 --> TypeError: form_hidden(): Argument #3 ($recursing) must be of type bool, array given, called in /home/richvioa/public_html/pos/app/Views/sales/register.php on line 448
+[Method: GET, Route: sales]
+in SYSTEMPATH/Helpers/form_helper.php on line 109.
+ 1 APPPATH/Views/sales/register.php(448): form_hidden('tuma_checkout_request_id', '', [...])
+ 2 SYSTEMPATH/View/View.php(224): include('/home/richvioa/public_html/pos/app/Views/sales/register.php')
+ 3 SYSTEMPATH/View/View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1173): CodeIgniter\View\View->render('sales/register', [], true)
+ 5 APPPATH/Controllers/Sales.php(1255): view('sales/register', [...])
+ 6 APPPATH/Controllers/Sales.php(74): App\Controllers\Sales->_reload()
+ 7 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Sales->getIndex()
+ 8 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sales))
+ 9 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-03-03 15:00:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:00:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:00:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:00:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:01:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:01:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:01:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:01:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+INFO - 2026-03-03 18:01:51 --> Tuma: Authentication successful
+INFO - 2026-03-03 18:01:52 --> Tuma: STK Push initiated - Checkout: ws_CO_03032026180152927722854082
+INFO - 2026-03-03 18:01:52 --> Tuma: Payment saved with ID: 5
+DEBUG - 2026-03-03 15:01:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:01:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:01:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+INFO - 2026-03-03 18:02:04 --> Tuma Callback received: {"status":"completed","merchant_request_id":"bcdc-4eba-8d75-ac023b2b96268625","checkout_request_id":"ws_CO_03032026180152927722854082","result_code":0,"result_desc":"The service request is processed successfully.","timestamp":"2026-03-03 18:02:04","mpesa_receipt_number":"UC3HW8HDN2","amount":5}
+INFO - 2026-03-03 18:02:04 --> Tuma: Processing callback - {"status":"completed","merchant_request_id":"bcdc-4eba-8d75-ac023b2b96268625","checkout_request_id":"ws_CO_03032026180152927722854082","result_code":0,"result_desc":"The service request is processed successfully.","timestamp":"2026-03-03 18:02:04","mpesa_receipt_number":"UC3HW8HDN2","amount":5}
+DEBUG - 2026-03-03 15:02:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+ERROR - 2026-03-03 18:02:14 --> SELECT `payments`.`sale_id`, SUM(CASE WHEN `payments`.`cash_adjustment` = 0 THEN `payments`.`payment_amount` ELSE 0 END) AS sale_payment_amount, SUM(CASE WHEN `payments`.`cash_adjustment` = 1 THEN `payments`.`payment_amount` ELSE 0 END) AS sale_cash_adjustment, GROUP_CONCAT(CONCAT(`payments`.`payment_type`, " ", (`payments`.`payment_amount` - `payments`.`cash_refund`)) SEPARATOR ", ") AS payment_type
+FROM `ospos_sales_payments` AS `payments`
+INNER JOIN `ospos_sales` ON `ospos_sales`.`sale_id` = `payments`.`sale_id`
+WHERE `ospos_sales`.`sale_status` = 0 AND DATE(ospos_sales.sale_time) BETWEEN '2026-03-03' AND '2026-03-03'
+GROUP BY `payments`.`sale_id`
+ERROR - 2026-03-03 18:02:14 --> SELECT `payments`.`sale_id`, SUM(CASE WHEN `payments`.`cash_adjustment` = 0 THEN `payments`.`payment_amount` ELSE 0 END) AS sale_payment_amount, SUM(CASE WHEN `payments`.`cash_adjustment` = 1 THEN `payments`.`payment_amount` ELSE 0 END) AS sale_cash_adjustment, GROUP_CONCAT(CONCAT(`payments`.`payment_type`, " ", (`payments`.`payment_amount` - `payments`.`cash_refund`)) SEPARATOR ", ") AS payment_type
+FROM `ospos_sales_payments` AS `payments`
+INNER JOIN `ospos_sales` ON `ospos_sales`.`sale_id` = `payments`.`sale_id`
+WHERE `ospos_sales`.`sale_status` = 0 AND DATE(ospos_sales.sale_time) BETWEEN '2026-03-03' AND '2026-03-03'
+GROUP BY `payments`.`sale_id`
+DEBUG - 2026-03-03 15:02:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:02:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:03:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:03:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+ERROR - 2026-03-03 18:03:04 --> SELECT `payments`.`sale_id`, SUM(CASE WHEN `payments`.`cash_adjustment` = 0 THEN `payments`.`payment_amount` ELSE 0 END) AS sale_payment_amount, SUM(CASE WHEN `payments`.`cash_adjustment` = 1 THEN `payments`.`payment_amount` ELSE 0 END) AS sale_cash_adjustment, GROUP_CONCAT(CONCAT(`payments`.`payment_type`, " ", (`payments`.`payment_amount` - `payments`.`cash_refund`)) SEPARATOR ", ") AS payment_type
+FROM `ospos_sales_payments` AS `payments`
+INNER JOIN `ospos_sales` ON `ospos_sales`.`sale_id` = `payments`.`sale_id`
+WHERE `ospos_sales`.`sale_status` = 0 AND DATE(ospos_sales.sale_time) BETWEEN '2026-03-03' AND '2026-03-03'
+GROUP BY `payments`.`sale_id`
+ERROR - 2026-03-03 18:03:04 --> SELECT `payments`.`sale_id`, SUM(CASE WHEN `payments`.`cash_adjustment` = 0 THEN `payments`.`payment_amount` ELSE 0 END) AS sale_payment_amount, SUM(CASE WHEN `payments`.`cash_adjustment` = 1 THEN `payments`.`payment_amount` ELSE 0 END) AS sale_cash_adjustment, GROUP_CONCAT(CONCAT(`payments`.`payment_type`, " ", (`payments`.`payment_amount` - `payments`.`cash_refund`)) SEPARATOR ", ") AS payment_type
+FROM `ospos_sales_payments` AS `payments`
+INNER JOIN `ospos_sales` ON `ospos_sales`.`sale_id` = `payments`.`sale_id`
+WHERE `ospos_sales`.`sale_status` = 0 AND DATE(ospos_sales.sale_time) BETWEEN '2026-03-03' AND '2026-03-03'
+GROUP BY `payments`.`sale_id`
+DEBUG - 2026-03-03 15:03:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:03:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:03:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:22:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:38:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:38:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:38:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 15:39:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 16:08:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.
+DEBUG - 2026-03-03 19:20:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\DatabaseHandler' driver.

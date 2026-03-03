@@ -1,0 +1,109 @@
+[03-Mar-2026 08:33:52 America/New_York] Migrating to 3.1.1 (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.0.2_to_3.1.1.sql)
+[03-Mar-2026 08:33:52 America/New_York] error: 1091
+[03-Mar-2026 08:33:52 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_suspended_payments_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:52 America/New_York] error: 1091
+[03-Mar-2026 08:33:52 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_suspended_items_taxes_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:52 America/New_York] error: 1091
+[03-Mar-2026 08:33:52 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_suspended_items_taxes_ibfk_2`; check that it exists
+[03-Mar-2026 08:33:52 America/New_York] error: 1091
+[03-Mar-2026 08:33:52 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_suspended_items_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:52 America/New_York] error: 1091
+[03-Mar-2026 08:33:52 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_suspended_items_ibfk_2`; check that it exists
+[03-Mar-2026 08:33:52 America/New_York] error: 1091
+[03-Mar-2026 08:33:52 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_suspended_items_ibfk_3`; check that it exists
+[03-Mar-2026 08:33:52 America/New_York] error: 1091
+[03-Mar-2026 08:33:52 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_suspended_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:52 America/New_York] error: 1091
+[03-Mar-2026 08:33:52 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_suspended_ibfk_2`; check that it exists
+[03-Mar-2026 08:33:52 America/New_York] Migrated to 3.1.1
+[03-Mar-2026 08:33:52 America/New_York] Migrating sales tax history. The number of sales that will be migrated is 0
+[03-Mar-2026 08:33:52 America/New_York] Migrating sales tax history. The number of sales that will be migrated is finished.
+[03-Mar-2026 08:33:52 America/New_York] Migrating to 3.2.0 (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.1.1_to_3.2.0.sql)
+[03-Mar-2026 08:33:52 America/New_York] Migrated to 3.2.0
+[03-Mar-2026 08:33:52 America/New_York] Migrating to 3.2.1 (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.2.0_to_3.2.1.sql)
+[03-Mar-2026 08:33:52 America/New_York] Migrated to 3.2.1
+[03-Mar-2026 08:33:52 America/New_York] Migrating to attributes (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_attributes.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to attributes
+[03-Mar-2026 08:33:53 America/New_York] Migrating to 3.3.0 (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.2.1_to_3.3.0.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to 3.3.0
+[03-Mar-2026 08:33:53 America/New_York] Migrating to indiagst (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_indiagst.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to indiagst
+[03-Mar-2026 08:33:53 America/New_York] Migrating tax configuration
+[03-Mar-2026 08:33:53 America/New_York] Migrating tax configuration completed
+[03-Mar-2026 08:33:53 America/New_York] Migrating to indiagst1 (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_indiagst1.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to indiagst1
+[03-Mar-2026 08:33:53 America/New_York] Fix definition of Supplier.Tax Id
+[03-Mar-2026 08:33:53 America/New_York] Definition of Supplier.Tax Id corrected
+[03-Mar-2026 08:33:53 America/New_York] Migrating to indiagst2 (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_indiagst2.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to indiagst2
+[03-Mar-2026 08:33:53 America/New_York] Migrating to type (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_decimal_attribute_type.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to type
+[03-Mar-2026 08:33:53 America/New_York] Migrating to 4217 (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_add_iso_4217.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to 4217
+[03-Mar-2026 08:33:53 America/New_York] Migrating to paymenttracking (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_paymenttracking.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to paymenttracking
+[03-Mar-2026 08:33:53 America/New_York] Migrating to refundtracking (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_refundtracking.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to refundtracking
+[03-Mar-2026 08:33:53 America/New_York] Migrating to dbfix (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_dbfix.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to dbfix
+[03-Mar-2026 08:33:53 America/New_York] Migrating to datetime (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.0_fix_attribute_datetime.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to datetime
+[03-Mar-2026 08:33:53 America/New_York] Migrating to paymentdatefix (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.2_paymentdatefix.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to paymentdatefix
+[03-Mar-2026 08:33:53 America/New_York] Migrating to saleschangeprice (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.2_saleschangeprice.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to saleschangeprice
+[03-Mar-2026 08:33:53 America/New_York] Migrating modify_attr_links_constraint
+[03-Mar-2026 08:33:53 America/New_York] Migrating to constraint (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.2_modify_attr_links_constraint.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to constraint
+[03-Mar-2026 08:33:53 America/New_York] Migrating modify_attr_links_constraint
+[03-Mar-2026 08:33:53 America/New_York] Migrating add_item_kit_number
+[03-Mar-2026 08:33:53 America/New_York] Migrating to number (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.3_add_kits_item_number.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to number
+[03-Mar-2026 08:33:53 America/New_York] Migrating add_item_kit_number
+[03-Mar-2026 08:33:53 America/New_York] Migrating modify_session_datatype
+[03-Mar-2026 08:33:53 America/New_York] Migrating to datatype (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.3.4_modify_session_datatype.sql)
+[03-Mar-2026 08:33:53 America/New_York] Migrated to datatype
+[03-Mar-2026 08:33:53 America/New_York] Migrating modify_session_datatype
+[03-Mar-2026 08:33:53 America/New_York] Migrating database_optimizations
+[03-Mar-2026 08:33:53 America/New_York] Migrating to optimizations (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.4.0_database_optimizations.sql)
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_customers_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_ibfk_2`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_sales_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_receivings_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_inventory_ibfk_2`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_grants_ibfk_2`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_employees_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_items_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_receivings_ibfk_2`; check that it exists
+[03-Mar-2026 08:33:53 America/New_York] error: 1091
+[03-Mar-2026 08:33:53 America/New_York] error: Can't DROP FOREIGN KEY `ospos_suppliers_ibfk_1`; check that it exists
+[03-Mar-2026 08:33:54 America/New_York] Migrated to optimizations
+[03-Mar-2026 08:33:54 America/New_York] Migrating database_optimizations completed
+[03-Mar-2026 08:33:54 America/New_York] Migrating remove_duplicate_links
+[03-Mar-2026 08:33:54 America/New_York] Migrating remove_duplicate_links completed
+[03-Mar-2026 08:33:54 America/New_York] Migrating expense categories module
+[03-Mar-2026 08:33:54 America/New_York] Migrating expense categories module completed
+[03-Mar-2026 08:33:54 America/New_York] Migrating database to CodeIgniter4 formats
+[03-Mar-2026 08:33:54 America/New_York] Migrating to conversion (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.4.0_ci4_conversion.sql)
+[03-Mar-2026 08:33:54 America/New_York] Migrated to conversion
+[03-Mar-2026 08:33:54 America/New_York] Migrating to CodeIgniter4 formats completed
+[03-Mar-2026 08:33:54 America/New_York] Migrating to constraint (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.4.0_attribute_links_unique_constraint.sql)
+[03-Mar-2026 08:33:55 America/New_York] Migrated to constraint
+[03-Mar-2026 08:33:55 America/New_York] Migrating sessions table
+[03-Mar-2026 08:33:55 America/New_York] Migrating to table (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.4.1_migrate_sessions_table.sql)
+[03-Mar-2026 08:33:55 America/New_York] Migrated to table
+[03-Mar-2026 08:33:55 America/New_York] Migrating sessions table
+[03-Mar-2026 08:33:55 America/New_York] Migrating Optimization Indices
+[03-Mar-2026 08:33:55 America/New_York] Migrating Optimization Indices
+[03-Mar-2026 08:33:55 America/New_York] Migrating attribute_links unique constraint started
+[03-Mar-2026 08:33:55 America/New_York] Migrating to constraint (file: /home/richvioa/public_html/pos/app/Database/Migrations/sqlscripts/3.4.1_attribute_links_unique_constraint.sql)
+[03-Mar-2026 08:33:55 America/New_York] Migrated to constraint
