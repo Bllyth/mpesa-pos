@@ -33,7 +33,7 @@ This works with:
 
 The features include:
 
-- **M-PESA, Airtel Money, and bank payment integration** (supports 17+ Kenyan banks)
+- **M-PESA, Airtel Money, and bank payment integration** (supports 30+ Kenyan banks)
 - Stock management (items and kits with an extensible list of attributes)
 - VAT, GST, customer, and multi tiers taxation
 - Sale register with transactions logging
@@ -97,7 +97,7 @@ You can [check out the demo here](https://pos.tuma.co.ke) and log in with these 
 
 4. **Sign Up for Tuma Merchant Account**
    - Register at [merchant.tuma.co.ke](https://merchant.tuma.co.ke)
-   - Follow the onboarding guide: [Tuma Bank API Documentation](https://tuma.co.ke/updated-sbm-bank-kenya-api-documentation-and-guide-tutorial/)
+   - Follow the onboarding guide: [Tuma onboarding Guide](https://tuma.co.ke/updated-sbm-bank-kenya-api-documentation-and-guide-tutorial/)
    - The onboarding process is the same for all supported banks
    - Generate your API keys after completing onboarding
 
@@ -241,9 +241,4 @@ In short, you are free to use the application, but you cannot claim any property
 
 Any person or company found breaching the license agreement might find a bunch of monkeys at the door ready to destroy their servers.
 
-##  Credits
 
-| <div align="center">DigitalOcean</div> | <div align="center">JetBrains</div> | <div align="center">Travis CI</div> |
-| --- | --- | --- |
-| <div align="center"><a href="https://www.digitalocean.com?utm_medium=opensource&utm_source=opensourcepos" target="_blank"><img src="https://github.com/user-attachments/assets/fbbf7433-ed35-407d-8946-fd03d236d350" alt="DigitalOcean Logo" height="50"></a></div> | <div align="center"><a href="https://www.jetbrains.com/idea/" target="_blank"><img src="https://github.com/opensourcepos/opensourcepos/assets/12870258/187f9bbe-4484-475c-9b58-5e5d5f931f09" alt="IntelliJ IDEA Logo" height="50"></a></div> | <div align="center"><a href="https://www.travis-ci.com/" target="_blank"><img src="https://github.com/opensourcepos/opensourcepos/assets/12870258/71cc2b44-83af-4510-a543-6358285f43c6" alt="Travis CI Logo" height="50"></a></div> |
-| Many thanks to [DigitalOcean](https://www.digitalocean.com) for providing the project with hosting credits. | Many thanks to [JetBrains](https://www.jetbrains.com/) for providing a free license of [IntelliJ IDEA](https://www.jetbrains.com/idea/) to kindly support the development of OSPOS. | Many thanks to [Travis CI](https://www.travis-ci.com/) for providing a free continuous integration service for open source projects. |
