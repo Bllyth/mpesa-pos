@@ -105,7 +105,7 @@ You can [check out the demo here](https://pos.tuma.co.ke) and log in with these 
 
 5. **Configure Tuma API Keys**
    - In the POS system, navigate to: **Office > Configuration > Tuma**
-   - Enter your API keys generated from the merchant portal
+   - Enter your API keys generated from the merchant portal.
    
    ![Tuma Configuration](screenshots/tuma_config.png)
 
