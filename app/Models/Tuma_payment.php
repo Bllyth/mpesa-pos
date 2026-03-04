@@ -12,7 +12,7 @@ use CodeIgniter\Model;
  */
 class Tuma_payment extends Model
 {
-    protected $table = 'ospos_tuma_payments';
+    protected $table = 'tuma_pos_tuma_payments';
     protected $primaryKey = 'tuma_payment_id';
     protected $useAutoIncrement = true;
     protected $useSoftDeletes = false;

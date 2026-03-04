@@ -70,6 +70,8 @@ You can [check out the demo here](https://pos.tuma.co.ke) and log in with these 
 
 ### Requirements
 
+- **Domain name and hosting plan**: You can get one here[Get affordable domain name+ hosting](https://www.hostpinnacle.co.ke/clients/aff.php?aff=654)
+
 - **PHP version `8.1+`** is required. Please note that PHP needs to have the extensions `php-json`, `php-gd`, `php-bcmath`, `php-intl`, `php-openssl`, `php-mbstring`, `php-curl` and `php-xml` installed and enabled.
 - **MySQL `5.7`** or **MariaDB `10.x`** (MariaDB might offer better performance)
 - **Apache `2.4`** (Nginx should work fine too)
@@ -170,9 +172,6 @@ To uninstall (WARNING: This will wipe all data):
 docker/uninstall.sh
 ```
 
-#### Cloud Install
-
-If you choose DigitalOcean, [through this link](https://m.do.co/c/ac38c262507b), you will get a [**free $100, 60-day credit**](https://m.do.co/c/ac38c262507b).
 
 ### Support
 
