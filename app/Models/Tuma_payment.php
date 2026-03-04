@@ -8,7 +8,7 @@ use CodeIgniter\Model;
 /**
  * Tuma Payment Model
  * 
- * Handles database operations for Tuma payment records
+ * Handles database operations for Tuma payment records and their relationships
  */
 class Tuma_payment extends Model
 {
